@@ -1,11 +1,6 @@
-# OSFinances: página de venda
+# OSFinances: endereço antigo
 
-Página do programa OSFinances (OS Solution), publicada pelo GitHub Pages em https://ossolutionbr.github.io/osfinances/
+Esta página só redireciona para https://ossolution.com.br/osfinances/
 
-- `index.html`: página inteira (texto, estilo, Pix, WhatsApp e contrato). Preço, chave Pix, WhatsApp e e-mail ficam no bloco CONFIG, no fim do arquivo.
-- `img/`: telas do programa com dados de exemplo e `compartilhar.jpg` (1200×630), a imagem que aparece quando o link é enviado no WhatsApp, Instagram ou Linktree.
-- `vendor/qrcode.min.js`: biblioteca do QR Code (licença MIT).
-
-O código do programa fica no repositório privado `ossolutionbr/fin-invest`. Este repositório tem só a página.
-
-Desenvolvido por OS | SOLUTION.
+Preços e condições ficam em https://ossolution.com.br/catalogo.json (fonte única). Não colocar preço aqui.
+A página antiga continua no histórico do repositório.
